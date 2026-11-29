@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Luna Fits Niqabs</title>
+    <link rel="stylesheet" href="cssstyle1.css">
+     <style>
+        body {
+            background-color: #C7BBA0; 
+        }
+    </style>
+</head>
+
+<header id="top-banner">
+  <nav class="navbar">
+    <detail class="menu">
+<img class="logo"  src="logo.png"  >
+    <ul class="nav-links">
+   <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Abayas</a></li>
+   <li><a href="explore1.html">Hijab</a></li>
+   <li><a href="explore2.html">Niqab</a></li>
+      <li><a href="FAQs.html">FAQs</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+            <a href="#" id="cartIcon">
+  <img src="images\cart.png" alt="Cart" style="width: 40px; height: 40px;">
+</a>
+      </ul></nav></detail>
+  </nav>
+</header>
+
+<body>
+  <h1 align="center"> Niqab Sets </h1>
+   <div class="controls">
+    <select id="sort">
+      <option value="default">Sort by...</option>
+      <option value="price-asc">Price (low to high)</option>
+      <option value="price-desc">Price (high to low)</option>
+      <option value="name-asc">Name (A-Z)</option>
+      <option value="name-desc">Name (Z-A)</option>
+    </select>
+  </div>
+
+<table align="center">
+<div class = "cardsinside" id="cards">
+ <div class="card" data-name="Black Niqab" data-price="299">
+    <img src="images\black-niqab.jpeg" alt="Card Header Image" class="card-image">
+  <div class="card-content">
+    <h3 class="card-title">Black Niqab</h3>
+    <p class="card-description">
+     Rs. 250
+    </p>
+    <a href="Niqab.html" class="card-button">Details</a>
+   
+  </div>
+ </div>
+     <div class="card" data-name="2 beige Niqab Deal" data-price="549">
+  <img src="images\2skin.jpeg" alt="Card Header Image" class="card-image">
+  <div class="card-content">
+    <h3 class="card-title">2 beige Niqab Deal</h3>
+    <p class="card-description">
+     Rs. 549
+    </p>
+    <button class="btn add-to-cart" data-image="images\WhatsApp Image 2026-11-27 at 3.46.38 PM (2).jpeg" data-name="2 beige Niqab Deal" data-price="549">Add to cart</button>  
+  </div>
+</div>
+<div class="card" data-name="Blue Half Niqab" data-price="299">
+    <img src="images\gb-niqab.jpeg" alt="Card Header Image" class="card-image">
+  <div class="card-content">
+    <h3 class="card-title">Blue Half Niqab</h3>
+    <p class="card-description">
+     Rs. 250
+    </p>
+     <button class="btn add-to-cart" data-image="images\WhatsApp Image 2026-11-27 at 3.46.38 PM (1).jpeg" data-name="Blue Half Niqab" data-price="250">Add to cart</button>  
+  </div>
+ </div>
+ <div class="card" data-name="2 Red Half Niqab Deal" data-price="499">
+    <img src="images\2-red.jpeg" alt="Card Header Image" class="card-image">
+  <div class="card-content">
+    <h3 class="card-title">2 Red Half Niqab Deal</h3>
+    <p class="card-description">
+     Rs. 499
+    </p>
+     <button class="btn add-to-cart" data-image ="images\WhatsApp Image 2026-11-27 at 3.46.38 PM.jpeg "data-name="2 Red Half Niqab Deal" data-price="499">Add to cart</button>  
+  </div>
+ </div>
+</div>
+
+<!-- ONLY 1 CART HERE - OUTSIDE CARDS -->
+<div id="cartOverlay"></div>
+<aside id="cartPanel">
+  <div class="cart-head">
+    <span>Your Cart</span>
+    <button id="cartClose">&times;</button>
+  </div>
+  <div id="cartItems"></div>
+  <div class="cart-foot">Total: <span id="cartTotal">Rs.0</span></div>
+
+<a href="payment1.html">
+  <button style="width:100%; padding:15px; margin-top:5px; background:black; color:white; border:none; cursor:pointer;">Proceed to Payment</button>
+</a>
+</aside>
+</aside>
+
+<footer id="site-footer">
+    <div class="icons">
+                    <a href="https://www.facebook.com/">
+                        <img src="images\facebook.png" style="width: 40px; height: 40px;">
+                    </a>
+                    <a href="https://www.instagram.com/">
+                        <img src="images\insta.png" style="width: 40px; height: 40px;">
+                    </a>
+                    <a href="https://www.twitter.com/">
+                        <img src="images\twitter.png" style="width: 40px; height: 40px;">
+                    </a>
+                </div>
+     <p>&copy; 2026 Luna Fit. All rights reserved.</p>
+  </footer>
+
+<a href="contact.html"> <button> next </button></a>
+<script src="java.js"></script>
+</body>
+</html>
